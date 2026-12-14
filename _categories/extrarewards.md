@@ -1,7 +1,7 @@
 ---
 short_name: sharefixfee
 name: Extra Rewards Program
-open_source: (Must Read) Extra Rewards to my Delegators
+open_source: Extra Rewards to my Delegators (Must Read)
 title: Project
 subheading: This is what I contributed
 permalink: /extra-rewards-program/

@@ -13,17 +13,10 @@ Please be noted that this is <strong>not yet included</strong> Extra Rewards if 
 - Update: Since Epoch 445, Fix Fee of the block-chain would reduce from 340 to 170 ADA as a result of CIP-0094 poll. So the Sharing Fix Fee Rewards program also changed to 170 ADA as well.<br>
 - Update: Since Epoch 520, top Delegators changed to 100. So 170 ADA Fix Fee (Epoch Fee) Reward of Operator will be shared among top 100 Delegators whose Active Stake have more than 1000 ADA as Extra Rewards.<br></p>
 
-<div style="
-  width: 96vw;
-  max-width: 1600px;
-  position: relative;
-  left: 50%;
-  transform: translateX(-50%);
-  overflow-x: auto;
-">
+<div style="width: 100%; overflow-x: auto;">
   <iframe
     src="https://docs.google.com/spreadsheets/d/e/2PACX-1vTZW2yMsGnAkoo0RtrmqeAgsPLGI1TodIbJNMW1rvEpF_kUgaz2x_K9CI85y_0kyg/pubhtml?gid=940841719&amp;single=true&amp;widget=true&amp;headers=false"
-    style="width: 100%; min-width: 1100px; height: 950px; border: 0; display: block;">
+    style="width: 100%; min-width: 850px; height: 850px; border: 0;">
   </iframe>
 </div>
 

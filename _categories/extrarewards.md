@@ -16,7 +16,7 @@ Please be noted that this is <strong>not yet included</strong> Extra Rewards if 
 <div style="width: 100%; overflow-x: auto;">
   <iframe
     src="https://docs.google.com/spreadsheets/d/e/2PACX-1vTZW2yMsGnAkoo0RtrmqeAgsPLGI1TodIbJNMW1rvEpF_kUgaz2x_K9CI85y_0kyg/pubhtml?gid=940841719&amp;single=true&amp;widget=true&amp;headers=false"
-    style="width: 100%; min-width: 800px; height: 900px; border: 0;">
+    style="width: 100%; min-width: 850px; height: 850px; border: 0;">
   </iframe>
 </div>
 
